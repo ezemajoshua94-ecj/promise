@@ -1,0 +1,8 @@
+{
+    "firstname": "joshua" ,
+    "lastname": "chinekwu" ,
+    "age": 17,
+    "city": "Nigeria" ,
+    "email": "sam@sam.com",
+    "tecnolgies": ["javascript", "python", "java"]
+}

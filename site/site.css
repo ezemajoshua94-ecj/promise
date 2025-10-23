@@ -1,0 +1,20 @@
+div{
+    border: .2rem solid grey;
+}
+div>nav>ul{
+    border: .2rem solid gray; 
+    display: flex;
+    justify-content: space-around;
+}
+div>li{
+    border: .2rem solid blue;
+}
+section{
+    border: .2rem solid grey;
+    display: flex;
+}
+section>aside{
+    border: .2rem solid grey;
+    /* padding-left: 10%; */
+    margin-left: 50%;
+}
